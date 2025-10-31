@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLVault.API", "SQLVault.API\SQLVault.API.csproj", "{F74A70FB-13F9-4539-AF80-1ED2410EBA1A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLVault.Agent", "SQLVault.Agent\SQLVault.Agent.csproj", "{0423EF97-7349-4C34-B162-2DE317F03A18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLVault.Models", "SQLVault.Models\SQLVault.Models.csproj", "{0B2EDE07-5388-4759-9739-E4F2BB86DE88}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F74A70FB-13F9-4539-AF80-1ED2410EBA1A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F74A70FB-13F9-4539-AF80-1ED2410EBA1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F74A70FB-13F9-4539-AF80-1ED2410EBA1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F74A70FB-13F9-4539-AF80-1ED2410EBA1A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0423EF97-7349-4C34-B162-2DE317F03A18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0423EF97-7349-4C34-B162-2DE317F03A18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0423EF97-7349-4C34-B162-2DE317F03A18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0423EF97-7349-4C34-B162-2DE317F03A18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B2EDE07-5388-4759-9739-E4F2BB86DE88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B2EDE07-5388-4759-9739-E4F2BB86DE88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B2EDE07-5388-4759-9739-E4F2BB86DE88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B2EDE07-5388-4759-9739-E4F2BB86DE88}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

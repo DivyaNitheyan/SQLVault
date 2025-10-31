@@ -1,0 +1,15 @@
+C:\Project\SQLVault\SQLVault.Agent\bin\Debug\net8.0\SQLVault.Agent.exe
+C:\Project\SQLVault\SQLVault.Agent\bin\Debug\net8.0\SQLVault.Agent.deps.json
+C:\Project\SQLVault\SQLVault.Agent\bin\Debug\net8.0\SQLVault.Agent.runtimeconfig.json
+C:\Project\SQLVault\SQLVault.Agent\bin\Debug\net8.0\SQLVault.Agent.dll
+C:\Project\SQLVault\SQLVault.Agent\bin\Debug\net8.0\SQLVault.Agent.pdb
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\SQLVault.Agent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\SQLVault.Agent.AssemblyInfoInputs.cache
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\SQLVault.Agent.AssemblyInfo.cs
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\SQLVault.Agent.csproj.CoreCompileInputs.cache
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\SQLVault.Agent.sourcelink.json
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\SQLVault.Agent.dll
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\refint\SQLVault.Agent.dll
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\SQLVault.Agent.pdb
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\SQLVault.Agent.genruntimeconfig.cache
+C:\Project\SQLVault\SQLVault.Agent\obj\Debug\net8.0\ref\SQLVault.Agent.dll

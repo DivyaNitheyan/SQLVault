@@ -1,0 +1,12 @@
+C:\Project\SQLVault\SQLVault.Models\bin\Debug\net8.0\SQLVault.Models.deps.json
+C:\Project\SQLVault\SQLVault.Models\bin\Debug\net8.0\SQLVault.Models.dll
+C:\Project\SQLVault\SQLVault.Models\bin\Debug\net8.0\SQLVault.Models.pdb
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\SQLVault.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\SQLVault.Models.AssemblyInfoInputs.cache
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\SQLVault.Models.AssemblyInfo.cs
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\SQLVault.Models.csproj.CoreCompileInputs.cache
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\SQLVault.Models.sourcelink.json
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\SQLVault.Models.dll
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\refint\SQLVault.Models.dll
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\SQLVault.Models.pdb
+C:\Project\SQLVault\SQLVault.Models\obj\Debug\net8.0\ref\SQLVault.Models.dll
