@@ -1,7 +1,7 @@
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-builder.Services.AddControllers(); // This line is CRITICAL
+builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
@@ -14,10 +14,8 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-// Comment out HTTPS redirection for now to avoid the warning
-// app.UseHttpsRedirection();
-
+app.UseHttpsRedirection();
 app.UseAuthorization();
-app.MapControllers(); // This line is CRITICAL
+app.MapControllers();
 
 app.Run();
