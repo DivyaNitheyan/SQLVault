@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SQLVault.Agent")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65082dfcd8d8de935db5c24a29ce4b1dc0944b5e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd275832db2e9701e7c390ca8d197280c480c3eb")]
 [assembly: System.Reflection.AssemblyProductAttribute("SQLVault.Agent")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SQLVault.Agent")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
