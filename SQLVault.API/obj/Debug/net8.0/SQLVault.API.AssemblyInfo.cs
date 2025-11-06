@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SQLVault.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+745ed89570abaa0a6a1141feac6322474394b561")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff303e6647352cfc803610dc3be5df97097d3782")]
 [assembly: System.Reflection.AssemblyProductAttribute("SQLVault.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SQLVault.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

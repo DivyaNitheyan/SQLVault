@@ -7,6 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc" Version="2.3.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.21" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.2" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
@@ -14,6 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\SQLVault.Models\SQLVault.Models.csproj" />
+    <ProjectReference Include="..\SQLVault.Agent\SQLVault.Agent.csproj" />
   </ItemGroup>
 
 </Project>

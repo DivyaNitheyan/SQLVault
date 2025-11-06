@@ -5,6 +5,16 @@ namespace SQLVault.Models.Config
         public List<SqlServerInstance> Servers { get; set; } = new();
         public BackupPolicy DefaultPolicy { get; set; } = new();
     }
+    public class BackupResult
+    {
+        public bool Success { get; set; }
+        public string BackupFilePath { get; set; } = string.Empty;
+        public string IntegrityHash { get; set; } = string.Empty;
+        public double BackupSizeMB { get; set; }
+        public bool EncryptionVerified { get; set; }
+        public string EncryptionKeyId { get; set; } = string.Empty;
+        public string KeyFilePath { get; set; } = string.Empty;
+    }
 
     public class SqlServerInstance
     {
