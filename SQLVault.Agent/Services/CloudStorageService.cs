@@ -29,7 +29,7 @@ namespace SQLVault.Agent.Services
                 string localBackupPath = Path.Combine(localBackupFolder, Path.GetFileName(localFilePath));
                 File.Copy(localFilePath, localBackupPath, overwrite: true);
                 
-                Console.WriteLine($"✓ PRIMARY: File saved to local storage: {localBackupPath}");
+                Console.WriteLine($"  PRIMARY: File saved to local storage: {localBackupPath}");
                 
                 // Step 2: Then try cloud storage (secondary)
                 try
@@ -43,7 +43,7 @@ namespace SQLVault.Agent.Services
                     string cloudFilePath = Path.Combine(cloudFolder, Path.GetFileName(localFilePath));
                     File.Copy(localFilePath, cloudFilePath, overwrite: true);
                     
-                    Console.WriteLine($"✓ SECONDARY: File uploaded to cloud: {cloudFilePath}");
+                    Console.WriteLine($"  SECONDARY: File uploaded to cloud: {cloudFilePath}");
                     Console.WriteLine($"  File size: {new FileInfo(localBackupPath).Length / (1024.0 * 1024.0):F2} MB");
                     
                     return true;
@@ -51,8 +51,8 @@ namespace SQLVault.Agent.Services
                 catch (Exception cloudEx)
                 {
                     // Cloud upload failed, but local storage succeeded
-                    Console.WriteLine($"⚠️  Cloud upload failed, but local storage succeeded: {cloudEx.Message}");
-                    Console.WriteLine($"✓ File is available locally at: {localBackupPath}");
+                    Console.WriteLine($"  Cloud upload failed, but local storage succeeded: {cloudEx.Message}");
+                    Console.WriteLine($"  File is available locally at: {localBackupPath}");
                     return true; // Still return true because local storage worked
                 }
             }
@@ -82,7 +82,7 @@ namespace SQLVault.Agent.Services
                 }
 
                 // Step 2: If not in local, try cloud storage
-                Console.WriteLine($"⚠️  File not found in local storage, trying cloud...");
+                Console.WriteLine($"  File not found in local storage, trying cloud...");
                 
                 string cloudFolder = containerName == "backup-keys" 
                     ? @"C:\SQLVaultCloud\keys\" 
@@ -93,18 +93,18 @@ namespace SQLVault.Agent.Services
                 if (File.Exists(cloudFilePath))
                 {
                     File.Copy(cloudFilePath, localFilePath, overwrite: true);
-                    Console.WriteLine($"✓ Downloaded from CLOUD storage: {localFilePath}");
+                    Console.WriteLine($" Downloaded from CLOUD storage: {localFilePath}");
                     return true;
                 }
                 else
                 {
-                    Console.WriteLine($"✗ File not found in any storage: {fileName}");
+                    Console.WriteLine($" File not found in any storage: {fileName}");
                     return false;
                 }
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"✗ Download failed: {ex.Message}");
+                Console.WriteLine($" Download failed: {ex.Message}");
                 return false;
             }
         }
@@ -149,7 +149,7 @@ namespace SQLVault.Agent.Services
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"✗ List backups failed: {ex.Message}");
+                Console.WriteLine($" List backups failed: {ex.Message}");
                 return new List<string>();
             }
         }

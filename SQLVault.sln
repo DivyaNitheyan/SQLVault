@@ -9,6 +9,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLVault.Agent", "SQLVault.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLVault.Models", "SQLVault.Models\SQLVault.Models.csproj", "{0B2EDE07-5388-4759-9739-E4F2BB86DE88}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLVault.Masker", "SQLVault.Masker\SQLVault.Masker.csproj", "{04656B22-26A7-4C7A-8C1F-1DA3A28CFBA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQLVault.Masker.Models", "SQLVault.Masker.Models\SQLVault.Masker.Models.csproj", "{9EDEB170-72C0-4DEC-A8B4-487745756FEA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -30,5 +34,13 @@ Global
 		{0B2EDE07-5388-4759-9739-E4F2BB86DE88}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0B2EDE07-5388-4759-9739-E4F2BB86DE88}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0B2EDE07-5388-4759-9739-E4F2BB86DE88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04656B22-26A7-4C7A-8C1F-1DA3A28CFBA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04656B22-26A7-4C7A-8C1F-1DA3A28CFBA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04656B22-26A7-4C7A-8C1F-1DA3A28CFBA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04656B22-26A7-4C7A-8C1F-1DA3A28CFBA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EDEB170-72C0-4DEC-A8B4-487745756FEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EDEB170-72C0-4DEC-A8B4-487745756FEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EDEB170-72C0-4DEC-A8B4-487745756FEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EDEB170-72C0-4DEC-A8B4-487745756FEA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

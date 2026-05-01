@@ -61,11 +61,11 @@ namespace SQLVault.Agent.Services
             string decryptedHash = encryptionService.GenerateIntegrityHash(decryptedTestPath);
             bool integrityVerified = originalHash == decryptedHash;
     
-            Console.WriteLine($"✓ Encryption integrity verified: {integrityVerified}");
+            Console.WriteLine($" Encryption integrity verified: {integrityVerified}");
     
             // Clean up test files
             File.Delete(decryptedTestPath);
-            Console.WriteLine($"✓ Encrypted backup saved: {encryptedFilePath}");
+            Console.WriteLine($" Encrypted backup saved: {encryptedFilePath}");
     
             return new BackupResult
             {
@@ -98,7 +98,7 @@ namespace SQLVault.Agent.Services
             string backupPath = $"C:\\Temp\\{backupFileName}";
 
             Console.WriteLine($"Starting backup of {server.DatabaseName} to {backupPath}");
-            Console.WriteLine($"🔑 Generated key ID: {keyId}");
+            Console.WriteLine($" Generated key ID: {keyId}");
 
             try
             {
@@ -111,21 +111,21 @@ namespace SQLVault.Agent.Services
                 using var command = new SqlCommand(backupCommand, connection);
                 await command.ExecuteNonQueryAsync();
 
-                Console.WriteLine($"✓ Backup completed successfully: {backupPath}");
+                Console.WriteLine($" Backup completed successfully: {backupPath}");
 
                 // Store key securely
                 string keyFileName = $"{keyId}.key";
                 string keyFilePath = $"C:\\Temp\\{keyFileName}";
                 await File.WriteAllTextAsync(keyFilePath, encryptionKey);
-                Console.WriteLine($"🔑 Encryption key saved: {keyFilePath}");
+                Console.WriteLine($" Encryption key saved: {keyFilePath}");
 
                 // Generate integrity hash
                 string integrityHash = encryptionService.GenerateIntegrityHash(backupPath);
-                Console.WriteLine($"✓ Integrity hash generated: {integrityHash}");
+                Console.WriteLine($" Integrity hash generated: {integrityHash}");
 
                 // Encrypt the backup file with dynamic key
                 string encryptedFilePath = await encryptionService.EncryptBackupFileAsync(backupPath, encryptionKey);
-                Console.WriteLine($"✓ File encrypted: {encryptedFilePath}");
+                Console.WriteLine($" File encrypted: {encryptedFilePath}");
 
                 // Upload encrypted file to storage (local-first, then cloud)
                 bool fileUploadSuccess = await cloudStorageService.UploadBackupAsync(encryptedFilePath);
@@ -137,8 +137,8 @@ namespace SQLVault.Agent.Services
                 string fileLocation = await cloudStorageService.GetBackupLocationAsync(Path.GetFileName(encryptedFilePath));
                 string keyLocation = await cloudStorageService.GetBackupLocationAsync(keyFileName, "backup-keys");
         
-                Console.WriteLine($"📁 Encrypted file location: {fileLocation}");
-                Console.WriteLine($"🔑 Key file location: {keyLocation}");
+                Console.WriteLine($" Encrypted file location: {fileLocation}");
+                Console.WriteLine($" Key file location: {keyLocation}");
 
                 // Get file size BEFORE deleting the file
                 double backupSizeMB = new FileInfo(backupPath).Length / (1024.0 * 1024.0);
@@ -147,7 +147,7 @@ namespace SQLVault.Agent.Services
                 File.Delete(backupPath);
                 File.Delete(encryptedFilePath);
                 File.Delete(keyFilePath);
-                Console.WriteLine("✓ Temporary files cleaned up");
+                Console.WriteLine(" Temporary files cleaned up");
 
                 return new BackupResult
                 {
@@ -161,7 +161,7 @@ namespace SQLVault.Agent.Services
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"✗ Backup process failed: {ex.Message}");
+                Console.WriteLine($" Backup process failed: {ex.Message}");
         
                 // Clean up any temporary files that might have been created
                 try
@@ -261,13 +261,13 @@ namespace SQLVault.Agent.Services
                 using var command = new SqlCommand("SELECT @@VERSION", connection);
                 var result = await command.ExecuteScalarAsync();
                 
-                Console.WriteLine($"✓ Connection successful to {server.ServerName}");
+                Console.WriteLine($" Connection successful to {server.ServerName}");
                 Console.WriteLine($"SQL Server version: {result}");
                 return true;
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"✗ Connection failed to {server.ServerName}: {ex.Message}");
+                Console.WriteLine($" Connection failed to {server.ServerName}: {ex.Message}");
                 return false;
             }
         }

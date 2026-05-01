@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Project\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj": {}
+    "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj": {}
   },
   "projects": {
-    "C:\\Project\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj": {
+    "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Project\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj",
+        "projectUniqueName": "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj",
         "projectName": "SQLVault.Models",
-        "projectPath": "C:\\Project\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj",
+        "projectPath": "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj",
         "packagesPath": "C:\\Users\\hvenkatesh\\.nuget\\packages\\",
-        "outputPath": "C:\\Project\\SQLVault\\SQLVault.Models\\obj\\",
+        "outputPath": "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Models\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\hvenkatesh\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -58,7 +58,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

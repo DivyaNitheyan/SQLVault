@@ -30,7 +30,7 @@ namespace SQLVault.Agent.Services
             using var cryptoStream = new CryptoStream(outputStream, aes.CreateEncryptor(), CryptoStreamMode.Write);
             await inputStream.CopyToAsync(cryptoStream);
             
-            Console.WriteLine($"✓ File encrypted: {encryptedFilePath}");
+            Console.WriteLine($" File encrypted: {encryptedFilePath}");
             return encryptedFilePath;
         }
 
@@ -53,7 +53,7 @@ namespace SQLVault.Agent.Services
             using var cryptoStream = new CryptoStream(inputStream, aes.CreateDecryptor(), CryptoStreamMode.Read);
             await cryptoStream.CopyToAsync(outputStream);
             
-            Console.WriteLine($"✓ File decrypted: {outputFilePath}");
+            Console.WriteLine($" File decrypted: {outputFilePath}");
             return outputFilePath;
         }
 

@@ -9252,11 +9252,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Project\\SQLVault\\SQLVault.API\\SQLVault.API.csproj",
+      "projectUniqueName": "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.API\\SQLVault.API.csproj",
       "projectName": "SQLVault.API",
-      "projectPath": "C:\\Project\\SQLVault\\SQLVault.API\\SQLVault.API.csproj",
+      "projectPath": "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.API\\SQLVault.API.csproj",
       "packagesPath": "C:\\Users\\hvenkatesh\\.nuget\\packages\\",
-      "outputPath": "C:\\Project\\SQLVault\\SQLVault.API\\obj\\",
+      "outputPath": "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.API\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\hvenkatesh\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -9271,11 +9271,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Project\\SQLVault\\SQLVault.Agent\\SQLVault.Agent.csproj": {
-              "projectPath": "C:\\Project\\SQLVault\\SQLVault.Agent\\SQLVault.Agent.csproj"
+            "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Agent\\SQLVault.Agent.csproj": {
+              "projectPath": "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Agent\\SQLVault.Agent.csproj"
             },
-            "C:\\Project\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj": {
-              "projectPath": "C:\\Project\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj"
+            "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj": {
+              "projectPath": "C:\\Users\\hvenkatesh\\OneDrive - Aptean-online\\Documents\\SQLVault (2)\\SQLVault\\SQLVault.Models\\SQLVault.Models.csproj"
             }
           }
         }
@@ -9335,7 +9335,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

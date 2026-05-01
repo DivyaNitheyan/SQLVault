@@ -11,7 +11,7 @@ var config = new BackupConfig
         new SqlServerInstance
         {
             ServerName = "APT04-201L234",
-            DatabaseName = "MaskingDemo1",
+            DatabaseName = "EAM_Project",
             UseWindowsAuth = true
         }
     },
@@ -47,18 +47,18 @@ foreach (var server in config.Servers)
             Console.WriteLine($"   Database: {server.DatabaseName}");
             Console.WriteLine($"   Size: {result.BackupSizeMB:F2} MB");
             Console.WriteLine($"   Integrity Hash: {result.IntegrityHash}");
-            Console.WriteLine($"   🔑 KEY ID: {result.EncryptionKeyId}");
-            Console.WriteLine($"   💡 SAVE THIS KEY ID FOR DECRYPTION!");
+            Console.WriteLine($"   KEY ID: {result.EncryptionKeyId}");
+            Console.WriteLine($"   SAVE THIS KEY ID FOR DECRYPTION!");
             Console.WriteLine($"   Portal: http://localhost:8080/portal");
         }
         else
         {
-            Console.WriteLine($"✗ Backup failed for {server.DatabaseName}");
+            Console.WriteLine($" Backup failed for {server.DatabaseName}");
         }
     }
     catch (Exception ex)
     {
-        Console.WriteLine($"✗ Backup failed for {server.DatabaseName}: {ex.Message}");
+        Console.WriteLine($" Backup failed for {server.DatabaseName}: {ex.Message}");
     }
 }
 
