@@ -202,14 +202,4 @@ Please make sure new code builds cleanly with `dotnet build` and follows the exi
 
 ---
 
-## 📄 License
-
-This project is currently unlicensed. If you intend to make it public on GitHub, consider adding an open-source license (MIT is a common, permissive choice). See [choosealicense.com](https://choosealicense.com/) for guidance.
-
----
-
-## 👤 Author
-
-Built by **[Your Name]** as part of an internship / learning project.
-
 If this project helped you, please ⭐ the repository!
